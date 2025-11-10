@@ -162,7 +162,7 @@ ToTensorV2()
 **Run:**
 
 ```bash
-python -m train.py --epochs 30 --batch_size 128 --lr 0.4 --weight_decay 5e-4 --data_root ./data
+python3 train.py 
 ```
 
 ---
