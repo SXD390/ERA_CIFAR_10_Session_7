@@ -1,0 +1,42 @@
+Layer                 Type                Output shape                    Params     Trainable
+----------------------------------------------------------------------------------------------
+c1a.conv              Conv2d              (1, 24, 32, 32)                    648           648
+c1a.bn                BatchNorm2d         (1, 24, 32, 32)                     48            48
+c1a.act               ReLU                (1, 24, 32, 32)                      0             0
+c1b.conv              Conv2d              (1, 24, 32, 32)                  5,184         5,184
+c1b.bn                BatchNorm2d         (1, 24, 32, 32)                     48            48
+c1b.act               ReLU                (1, 24, 32, 32)                      0             0
+c2a.dw.conv           Conv2d              (1, 24, 32, 32)                    216           216
+c2a.dw.bn             BatchNorm2d         (1, 24, 32, 32)                     48            48
+c2a.dw.act            ReLU                (1, 24, 32, 32)                      0             0
+c2a.pw.conv           Conv2d              (1, 32, 32, 32)                    768           768
+c2a.pw.bn             BatchNorm2d         (1, 32, 32, 32)                     64            64
+c2a.pw.act            ReLU                (1, 32, 32, 32)                      0             0
+c2b.conv              Conv2d              (1, 32, 32, 32)                  9,216         9,216
+c2b.bn                BatchNorm2d         (1, 32, 32, 32)                     64            64
+c2b.act               ReLU                (1, 32, 32, 32)                      0             0
+c2c.conv              Conv2d              (1, 32, 32, 32)                  9,216         9,216
+c2c.bn                BatchNorm2d         (1, 32, 32, 32)                     64            64
+c2c.act               ReLU                (1, 32, 32, 32)                      0             0
+c3a.conv              Conv2d              (1, 32, 32, 32)                  9,216         9,216
+c3a.bn                BatchNorm2d         (1, 32, 32, 32)                     64            64
+c3a.act               ReLU                (1, 32, 32, 32)                      0             0
+c3b.conv              Conv2d              (1, 48, 32, 32)                 13,824        13,824
+c3b.bn                BatchNorm2d         (1, 48, 32, 32)                     96            96
+c3b.act               ReLU                (1, 48, 32, 32)                      0             0
+c4a.conv              Conv2d              (1, 48, 32, 32)                 20,736        20,736
+c4a.bn                BatchNorm2d         (1, 48, 32, 32)                     96            96
+c4a.act               ReLU                (1, 48, 32, 32)                      0             0
+c4b.conv              Conv2d              (1, 64, 32, 32)                 27,648        27,648
+c4b.bn                BatchNorm2d         (1, 64, 32, 32)                    128           128
+c4b.act               ReLU                (1, 64, 32, 32)                      0             0
+c4c.conv              Conv2d              (1, 64, 32, 32)                 36,864        36,864
+c4c.bn                BatchNorm2d         (1, 64, 32, 32)                    128           128
+c4c.act               ReLU                (1, 64, 32, 32)                      0             0
+c4d.conv              Conv2d              (1, 64, 16, 16)                 36,864        36,864
+c4d.bn                BatchNorm2d         (1, 64, 16, 16)                    128           128
+c4d.act               ReLU                (1, 64, 16, 16)                      0             0
+gap                   AdaptiveAvgPool2d   (1, 64, 1, 1)                        0             0
+head                  Conv2d              (1, 10, 1, 1)                      640           640
+----------------------------------------------------------------------------------------------
+Total                                                                    172,016       172,016
